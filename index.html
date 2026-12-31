@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titán MMA | Gracias Familia - Feliz Año Nuevo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas de partículas / chispas de combate -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Barra de navegación -->
+  <header class="navbar" id="navbar">
+    <div class="nav-brand">
+      <img src="Club.jpeg" alt="Logo Titán MMA" class="nav-logo" />
+      <span>TITÁN <strong>MMA</strong></span>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Club</a>
+      <a href="#entrenadores">Entrenadores</a>
+      <a href="#familia">Familia</a>
+      <a href="#momentos">Momentos</a>
+      <a href="#pelea">Mi Pelea</a>
+      <a href="#reflexion">Año Nuevo</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <!-- SECCIÓN 1: CLUB / LOGO TITÁN MMA -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <div class="logo-ring">
+        <img src="Club.jpeg" alt="Logo Titán MMA" class="hero-logo" />
+      </div>
+      <p class="hero-subtitle">MMA • BOXEO • KICKBOXING • LUCHA • GRAPPLING</p>
+      <h1 class="hero-title">GRACIAS <span>TITÁN MMA</span></h1>
+      <p class="hero-text">
+        Quiero agradecerles de todo corazón por el gran trabajo que han hecho. Andaba con
+        miedo, pero siempre me ha gustado practicar las MMA, y hoy me siento muy alegre y
+        bendecido de haber podido entrenar en su club gracias a mi amigo.
+      </p>
+      <div class="hero-buttons">
+        <a href="#entrenadores" class="btn btn-primary">Ver Homenaje</a>
+        <a href="#pelea" class="btn btn-outline">Mi Pelea</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: ENTRENADORES (ANA CRUZ Y CHRISTOPHER REYES) -->
+  <section id="entrenadores" class="section bg-martial-1">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">ESQUINA DE CAMPEONES</span>
+        <h2>ANA CRUZ &amp; <span>CHRISTOPHER REYES</span></h2>
+        <p>
+          Grandes entrenadores y mejores personas. Me encanta esta academia porque somos muy
+          unidos y siempre nos impulsan a dar lo mejor.
+        </p>
+      </div>
+
+      <div class="cards-grid two-cols">
+        <article class="fighter-card reveal">
+          <div class="card-img-wrap" data-lightbox="Ana.jpeg" data-caption="Orgullo de mi país, Medalla de Oro en el Mundial de MMA">
+            <img src="Ana.jpeg" alt="Ana Cruz" />
+            <div class="card-badge">COACH • CAMPEONA</div>
+          </div>
+          <div class="card-body">
+            <h3>Ana Cruz</h3>
+            <p>
+              Gracias, Ana, por tu entrega, tu ejemplo y por demostrar que con disciplina se
+              alcanza la cima. Eres un orgullo para todos nosotros.
+            </p>
+          </div>
+        </article>
+
+        <article class="fighter-card reveal">
+          <div class="card-img-wrap" data-lightbox="Cris.jpeg" data-caption="Gracias por guiarme y creer en mí">
+            <img src="Cris.jpeg" alt="Christopher Reyes" />
+            <div class="card-badge">COACH • GUERRERO</div>
+          </div>
+          <div class="card-body">
+            <h3>Christopher Reyes</h3>
+            <p>
+              Gracias, Cris, por cada corrección, cada ronda y cada palabra de aliento. Tú y
+              Ana hacen de Titán MMA un lugar inolvidable.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: LA GRAN FAMILIA -->
+  <section id="familia" class="section bg-martial-2">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">HERMANDAD EN EL TATAMI</span>
+        <h2>SOMOS UNA <span>GRAN FAMILIA</span></h2>
+        <p>
+          Somos muy unidos; me gusta eso porque siempre damos lo mejor de todos y siempre
+          estamos ahí para apoyarnos el uno al otro.
+        </p>
+      </div>
+
+      <div class="gallery-feature">
+        <figure class="feature-photo reveal" data-lightbox="Grupo.jpeg" data-caption="Una gran familia dentro y fuera de la jaula">
+          <img src="Grupo.jpeg" alt="Familia Titán MMA" />
+          <figcaption>Disciplina, respeto y unión.</figcaption>
+        </figure>
+        <figure class="feature-photo reveal" data-lightbox="Grupo2.jpeg" data-caption="Todos juntos celebrando el camino">
+          <img src="Grupo2.jpeg" alt="Familia Titán MMA" />
+          <figcaption>Un equipo que nunca se rinde.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: MOMENTOS FELICES -->
+  <section id="momentos" class="section bg-martial-3">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">UNIÓN &amp; AMISTAD</span>
+        <h2>MOMENTOS <span>FELICES</span></h2>
+        <p>
+          Gracias a todos por los momentos felices que hemos compartido. Somos una gran
+          familia, un gran equipo, siempre presentes para apoyarnos.
+        </p>
+      </div>
+
+      <div class="masonry-grid">
+        <div class="moment-card reveal" data-lightbox="Compartir.jpeg" data-caption="Momentos felices en familia">
+          <img src="Compartir.jpeg" alt="Momentos felices en familia" />
+          <div class="moment-overlay">
+            <span>Momentos Felices</span>
+          </div>
+        </div>
+
+        <div class="moment-card reveal" data-lightbox="Amigos.jpeg" data-caption="Compartiendo sonrisas y medallas">
+          <img src="Amigos.jpeg" alt="Compartiendo sonrisas" />
+          <div class="moment-overlay">
+            <span>Sonrisas y Medallas</span>
+          </div>
+        </div>
+
+        <div class="moment-card reveal" data-lightbox="Amigos2.jpeg" data-caption="Lealtad y compañerismo">
+          <img src="Amigos2.jpeg" alt="Compañerismo" />
+          <div class="moment-overlay">
+            <span>Lealtad y Unión</span>
+          </div>
+        </div>
+
+        <div class="moment-card reveal" data-lightbox="Amigos3.jpeg" data-caption="Siempre respaldándonos">
+          <img src="Amigos3.jpeg" alt="Apoyo mutuo" />
+          <div class="moment-overlay">
+            <span>Siempre Juntos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 5: MI PELEA -->
+  <section id="pelea" class="section bg-martial-4">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag gold">OCTÁGONO &amp; CORAZÓN</span>
+        <h2>MI PRIMERA <span>PELEA</span></h2>
+        <p>
+          Agradezco de corazón la oportunidad que me han dado de vivir esta experiencia.
+          Aunque no se me dio el resultado esta vez, fue mi primera vez y la pasé muy bien
+          en familia. Voy a trabajar duro para darlo mucho mejor la próxima.
+        </p>
+      </div>
+
+      <div class="cards-grid two-cols">
+        <div class="fight-card reveal" data-lightbox="Pelea.jpeg" data-caption="De frente, con respeto y valentía">
+          <img src="Pelea.jpeg" alt="El valor de entrar al combate" />
+          <div class="fight-caption">El valor de entrar al combate</div>
+        </div>
+        <div class="fight-card reveal" data-lightbox="Pelea2.jpeg" data-caption="Dejando el alma en el suelo con mi esquina">
+          <img src="Pelea2.jpeg" alt="Aprendizaje y fuego para volver" />
+          <div class="fight-caption">Aprendizaje y fuego para volver</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 6: ILIA TOPURIA, REFLEXIÓN Y FELIZ AÑO NUEVO -->
+  <section id="reflexion" class="section final-section">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="final-grid">
+        <div class="final-image reveal" data-lightbox="Illia.jpeg" data-caption="Si Dios destruye tus planes, tal vez es porque tus planes podrían destruirte.">
+          <img src="Illia.jpeg" alt="Ilia Topuria" />
+        </div>
+
+        <div class="final-text reveal">
+          <span class="tag gold">ILIA TOPURIA • REFLEXIÓN</span>
+          <h2>
+            "Si Dios destruye tus planes, tal vez es porque tus planes
+            <span>podrían destruirte</span>."
+          </h2>
+          <p class="reflection-body">
+            A veces lo que parece un tropiezo es en realidad protección y preparación. No
+            pierdo la fe ni las ganas: cada caída me enseña, me fortalece y me acerca a la
+            mejor versión de mí.
+          </p>
+
+          <div class="new-year-box">
+            <h3>🎉 ¡FELIZ AÑO NUEVO, TITÁN MMA! 🎉</h3>
+            <p>
+              Me siento muy querido y soy parte de nuestra familia. Los quiero mucho a todos,
+              gracias por hacerme sentir en casa. ¡Que Dios los siga bendiciendo siempre!
+            </p>
+            <button id="celebrateBtn" class="btn btn-gold">¡Lanzar Fuegos Artificiales! 🎆</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <img src="Club.jpeg" alt="Logo Titán MMA" class="footer-logo" />
+    <p>Con gratitud eterna para <strong>Titán MMA</strong>, Ana Cruz, Christopher Reyes y toda la familia.</p>
+    <p class="footer-small">¡Feliz Año Nuevo y muchas bendiciones!</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <img id="lightboxImg" src="" alt="Vista ampliada" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Canvas de fuegos artificiales -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
